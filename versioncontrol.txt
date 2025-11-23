@@ -1,0 +1,1 @@
+Version control is a system that tracks and manages changes made to files or code over time. It allows developers to save different versions, compare updates, and restore previous states when needed. It is mainly used in software development for teamwork and safe code management.
